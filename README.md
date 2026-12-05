@@ -1,6 +1,6 @@
 # Scientific Citation Explorer
 
-A lightweight Streamlit web application that performs exactly two operations:
+A lightweight Streamlit web application that performs exactly two operations:ش
 
 1. **Search** for scientific papers on a user-provided research topic using the
    [OpenAlex](https://openalex.org) API and display the results in a structured
@@ -130,6 +130,10 @@ or topic matching.
 * `references_count` is the number of **outgoing** references
   (`referenced_works_count` in OpenAlex).
 * Missing information is represented as missing, never guessed.
+
+#For testing the application:
+
+https://scientific-citation-explorer.streamlit.app/
 
 ### Caching
 
